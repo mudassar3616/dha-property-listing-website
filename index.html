@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DHA Property Listing — Practice Website</title>
+<meta name="description" content="A responsive real estate listing practice website with search and filters, built with HTML, CSS and JavaScript.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#">DHA<span>Properties</span></a>
+  <nav>
+    <a href="#listings">Listings</a>
+    <a href="#areas">Areas</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="btn btn-small" href="#contact">Book a Visit</a>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">Lahore · DHA &amp; nearby areas</p>
+  <h1>Find a home that fits your family, not just your budget.</h1>
+  <p class="hero-text">Browse sample houses and plots, filter by area and price, and shortlist the ones you want to visit.</p>
+  <form class="search" id="searchForm">
+    <input type="search" id="searchInput" placeholder="Search area, e.g. Phase 6" aria-label="Search listings">
+    <select id="typeFilter" aria-label="Property type">
+      <option value="all">All types</option>
+      <option value="House">House</option>
+      <option value="Plot">Plot</option>
+      <option value="Apartment">Apartment</option>
+    </select>
+    <select id="priceFilter" aria-label="Price range">
+      <option value="all">Any price</option>
+      <option value="low">Under PKR 3 crore</option>
+      <option value="mid">PKR 3–6 crore</option>
+      <option value="high">Above PKR 6 crore</option>
+    </select>
+    <button class="btn" type="submit">Search</button>
+  </form>
+</section>
+
+<main>
+  <section id="listings" class="section">
+    <div class="section-head">
+      <h2>Featured listings</h2>
+      <p id="resultCount"></p>
+    </div>
+    <div class="grid" id="listingGrid"></div>
+    <p class="empty" id="emptyState" hidden>No listing matches your search. Try a different area or price.</p>
+  </section>
+
+  <section id="areas" class="section areas">
+    <h2>Popular areas</h2>
+    <div class="area-grid">
+      <article><h3>DHA Phase 6</h3><p>Wide roads, parks and schools nearby. Good for families.</p></article>
+      <article><h3>DHA Phase 8</h3><p>Newer blocks with modern houses and growing commercial areas.</p></article>
+      <article><h3>Johar Town</h3><p>Central location with easy access to markets and offices.</p></article>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <h2>Want to visit a property?</h2>
+    <p>Send your name and phone number and we will call you back to arrange a visit.</p>
+    <form id="contactForm">
+      <input required placeholder="Your name" aria-label="Your name">
+      <input required type="tel" placeholder="Phone / WhatsApp number" aria-label="Phone number">
+      <button class="btn" type="submit">Request a call</button>
+    </form>
+    <p class="form-note" id="formNote" role="status"></p>
+  </section>
+</main>
+
+<footer>
+  <p>Practice project by Mudassar Hussain — sample listings only, not real properties for sale.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
